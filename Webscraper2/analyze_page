@@ -1,0 +1,17 @@
+# analyze_page.py
+from scraper import BorsaItalianaScraper
+
+def analyze_single_page():
+    """Analizza una singola pagina per trovare i selettori corretti"""
+    scraper = BorsaItalianaScraper()
+    
+    # Usa un URL di esempio dal tuo file
+    test_url = "https://www.borsaitaliana.it/borsa/cw-e-certificates/eurotlx/listino-ufficiale.html?isin=XS2173127957&lang=it"
+    
+    print("🧪 Analisi della struttura HTML della pagina...")
+    print(f"URL: {test_url}")
+    
+    scraper.test_selectors(test_url)
+
+if __name__ == "__main__":
+    analyze_single_page()
